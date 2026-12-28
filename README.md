@@ -47,15 +47,15 @@ There are two alternative options to install `slurm_sweep`:
 
 - **Install the latest release from [PyPI][]**:
 
-  ```bash
-  pip install slurm_sweep
-  ```
+    ```bash
+    pip install slurm_sweep
+    ```
 
 - **Install the latest development version**:
 
-  ```bash
-  pip install git+https://github.com/quadbio/slurm_sweep.git@main
-  ```
+    ```bash
+    pip install git+https://github.com/quadbio/slurm_sweep.git@main
+    ```
 
 ## Release notes
 
